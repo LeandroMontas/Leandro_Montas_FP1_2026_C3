@@ -1,0 +1,10 @@
+{
+  "clientes": [
+    { "id": 1, "nombre": "Ana Perez", "telefono": "555-1111" },
+    { "id": 2, "nombre": "Luis Gomez", "telefono": "555-2222" }
+  ],
+  "prestamos": [
+    { "id": 1, "clienteId": 1, "valorVehiculo": 150000.00, "precio": 140000.00, "avance": 20000.00, "meses": 12, "interesAnual": 18.00 },
+    { "id": 2, "clienteId": 2, "valorVehiculo": 120000.00, "precio": 100000.00, "avance": 10000.00, "meses": 10, "interesAnual": 0.00 }
+  ]
+}
