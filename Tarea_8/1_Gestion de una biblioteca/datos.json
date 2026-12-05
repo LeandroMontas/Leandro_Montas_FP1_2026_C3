@@ -1,0 +1,19 @@
+{
+  "libros": [
+    {"id": 1, "titulo": "Cien anios de soledad ", "autor": "Gabriel Garcia Marquez", "anio": 1967, "disponible": 1},
+    {"id": 2, "titulo": "El principito", "autor": "Antoine de Saint-Exupery", "anio": 1943, "disponible": 0},
+    {"id": 3, "titulo": "Don Quijote de la Mancha", "autor": "Miguel de Cervantes", "anio": 1605, "disponible": 1}
+  ],
+  "estudiantes": [
+    {"id": 1, "nombre": "Ana Perez", "carrera": "Ingenieria en Sistemas"},
+    {"id": 2, "nombre": "Carlos Ruiz", "carrera": "Administracion"}
+  ],
+  "empleados": [
+    {"id": 1, "nombre": "Luis Gomez", "cargo": "Bibliotecario"},
+    {"id": 2, "nombre": "Maria Lopez", "cargo": "Atencion al publico"}
+  ],
+  "prestamos": [
+    {"id": 1, "idLibro": 1, "idEstudiante": 1, "idEmpleado": 1, "fechaPrestamo": "2026-04-01", "fechaDevolucion": "2026-04-15", "fechaDevuelta": "2026-04-10", "activo": 0},
+    {"id": 2, "idLibro": 2, "idEstudiante": 2, "idEmpleado": 2, "fechaPrestamo": "2026-05-01", "fechaDevolucion": "2026-05-20", "fechaDevuelta": "", "activo": 1}
+  ]
+}
